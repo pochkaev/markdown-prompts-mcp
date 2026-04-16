@@ -1,0 +1,1 @@
+"""Markdown prompts MCP server."""
